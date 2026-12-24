@@ -13,11 +13,11 @@ It works by patching a **copy** of `Cruel.pck`. Your original game files are nev
 3. Double-click `launch_cruelty.bat`.
 4. When CRUEL opens, press **INSERT** to toggle the menu.
 
-The ZIP already includes `build\CRUELTY.pck`. SHA-256: `d5c8464252db0bd036e84d938d7a0d4e81755a54c5899c9b2b02ad97cd9203a7`.
+The ZIP already includes `build\CRUELTY.pck`.
 
 That's it. The batch file starts `Cruel.exe` with `build\CRUELTY.pck` and leaves your Steam install alone.
 
-### If the game is in a different folder ( what dont think ) 
+### If the game is in a different folder ( what dont i think ) 
 
 By default the launcher looks in `C:\Program Files (x86)\Steam\steamapps\common\CRUEL`. If CRUEL is installed somewhere else, open a Command Prompt in the CRUELTY folder and run:
 
