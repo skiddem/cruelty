@@ -1,14 +1,14 @@
 # CRUELTY
 
-CRUELTY is a mod menu for **CRUEL**. It runs inside the game, shows the items and enemies through walls, adds aim support, and lets you change player stats from a clean in-game menu.
+CRUELTY is a ** opensource ** mod menu for **CRUEL**. It runs inside the game, shows the items and enemies through walls, adds aim support, and lets you change player stats from a clean in-game menu.
 
 It works by patching a **copy** of `Cruel.pck`. Your original game files are never touched, so you can always play normal CRUEL again by starting it from Steam.
 
-![CRUELTY menu](https://placehold.co/1280x720/0b0e14/f4f5f8?text=CRUELTY+Menu)
+![CRUELTY menu](https://files.catbox.moe/q737r2.png)
 
 ## Quick start
-
-1. Download the whole project as a ZIP: [Download CRUELTY](../../archive/refs/heads/main.zip), or open the repo page and click **Code -> Download ZIP**.
+(  Since im a skid, and i dont know how to bypass the github file size upload thingy, i have to give yall a external download URL :(   )
+1. go on https://buzzheavier.com/rpfvoicxmr3t (yes its opensource)
 2. Unzip it somewhere safe, like your Desktop.
 3. Double-click `launch_cruelty.bat`.
 4. When CRUEL opens, press **INSERT** to toggle the menu.
@@ -17,7 +17,7 @@ The ZIP already includes `build\CRUELTY.pck`. SHA-256: `d5c8464252db0bd036e84d93
 
 That's it. The batch file starts `Cruel.exe` with `build\CRUELTY.pck` and leaves your Steam install alone.
 
-### If the game is in a different folder
+### If the game is in a different folder ( what dont think ) 
 
 By default the launcher looks in `C:\Program Files (x86)\Steam\steamapps\common\CRUEL`. If CRUEL is installed somewhere else, open a Command Prompt in the CRUELTY folder and run:
 
@@ -53,7 +53,7 @@ All keybinds can be changed in **Settings -> Keybinds**.
 
 ## What's inside
 
-![CRUELTY visuals](https://placehold.co/1280x720/0b0e14/f4f5f8?text=CRUELTY+Visuals)
+![CRUELTY visuals](https://files.catbox.moe/x94sna.png)
 
 ### Aimbot
 
@@ -80,9 +80,13 @@ All keybinds can be changed in **Settings -> Keybinds**.
 - **Menu** tab: keybinds panel, bottom dock, watermark, animations, accent color, backdrop dim and menu scale.
 - **Keybinds** tab: click any keybind and press a new key.
 
+### FOR YOU! / EXTRAS
+
+- if you enabled "unlock all weapons", you change with 1-3 through weapons
+
 Your settings are saved to `%APPDATA%\Godot\app_userdata\CRUEL\cruelty.cfg`.
 
-![CRUELTY settings](https://placehold.co/1280x720/0b0e14/f4f5f8?text=CRUELTY+Settings)
+![CRUELTY settings](https://files.catbox.moe/c9pp1t.png)
 
 ## Files
 
@@ -92,4 +96,4 @@ Your settings are saved to `%APPDATA%\Godot\app_userdata\CRUEL\cruelty.cfg`.
 | `build\CRUELTY.pck` | Patched game pack used by the launcher |
 | `src\cruelty.gd` | Menu, overlay and stat logic |
 
-See [OFFSETS.md](OFFSETS.md) for the current build numbers.
+See [OFFSETS.md](OFFSETS.md) for the current build numbers. ( idk ai´s idea ) 
