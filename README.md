@@ -97,3 +97,10 @@ Your settings are saved to `%APPDATA%\Godot\app_userdata\CRUEL\cruelty.cfg`.
 | `src\cruelty.gd` | Menu, overlay and stat logic |
 
 See [OFFSETS.md](OFFSETS.md) for the current build numbers. ( idk ai´s idea ) 
+
+## Credits
+
+- **Opencode** : making the base
+- **Rea** : dumping/finding the offsets
+- **antigravity/Gemini Helium/Hydrogen** : remaking the gui from some screenshot
+- **[Me](https://github.com/skiddem)** : For making the prompts
