@@ -1,4 +1,4 @@
-# CRUELTY
+# CRUELTY - YES I MADE IT WITH AI! ( FULLY )
 
 CRUELTY is a ** opensource ** mod menu for **CRUEL**. It runs inside the game, shows the items and enemies through walls, adds aim support, and lets you change player stats from a clean in-game menu.
 
